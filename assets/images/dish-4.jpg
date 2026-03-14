@@ -1,0 +1,19 @@
+<svg width="600" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="grad4" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FAF8F3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5F1E8;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#grad4)"/>
+  <circle cx="300" cy="250" r="70" fill="#3E2723" opacity="0.9"/>
+  <circle cx="300" cy="250" r="50" fill="#5D4037" opacity="0.8"/>
+  <ellipse cx="350" cy="280" rx="40" ry="30" fill="#FFFAF0" opacity="0.9"/>
+  <circle cx="250" cy="300" r="8" fill="#DC143C" opacity="0.8"/>
+  <circle cx="270" cy="310" r="6" fill="#DC143C" opacity="0.8"/>
+  <circle cx="330" cy="310" r="7" fill="#DC143C" opacity="0.8"/>
+  <text x="300" y="400" font-family="serif" font-size="32" fill="#2C2C2C" text-anchor="middle" font-weight="bold">Chocolate Fondant</text>
+  <text x="300" y="440" font-family="sans-serif" font-size="16" fill="#5A5A5A" text-anchor="middle">Elegant Dessert</text>
+  <text x="300" y="520" font-family="serif" font-size="28" fill="#C9A961" text-anchor="middle" font-weight="bold">$18</text>
+  <text x="300" y="560" font-family="sans-serif" font-size="12" fill="#8B8B8B" text-anchor="middle">Replace with actual food photo</text>
+</svg>

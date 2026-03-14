@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | SOFRA</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS (Grid & Utilities Only) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="navbar-container">
+
+                <a href="index.html" class="navbar-brand">SOFRA</a>
+
+                <div class="navbar-menu" id="navbarMenu">
+                    <ul class="navbar-nav">
+                        <li><a href="index.html#home" class="nav-link">Home</a></li>
+                        <li><a href="index.html#about" class="nav-link">About</a></li>
+                        <li><a href="index.html#menu" class="nav-link">Menu</a></li>
+                        <li><a href="index.html#experience" class="nav-link">Experience</a></li>
+                        <li><a href="index.html#testimonials" class="nav-link">Reviews</a></li>
+                    </ul>
+
+                    <a href="index.html#reservation" class="btn btn-primary nav-cta hover-glow">
+                        Reserve Table
+                    </a>
+                </div>
+
+                <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- 404 Content -->
+    <section class="hero-section"
+        style="min-height: 80vh; display: flex; align-items: center; justify-content: center; text-align: center;">
+        <div class="hero-overlay"></div>
+        <div class="container" style="position: relative; z-index: 2;">
+            <div class="animate-on-scroll">
+                <span class="section-subtitle" style="color: var(--color-accent-light);">ERROR 404</span>
+                <h1
+                    style="font-family: var(--font-heading); font-size: 8rem; color: var(--color-accent-primary); line-height: 1; margin-bottom: var(--space-md);">
+                    404
+                </h1>
+                <h2
+                    style="font-family: var(--font-heading); font-size: 2.5rem; color: var(--color-text-inverse); margin-bottom: var(--space-lg);">
+                    Page Not Found
+                </h2>
+                <p
+                    style="font-size: 1.125rem; color: rgba(250, 248, 243, 0.8); margin-bottom: var(--space-2xl); max-width: 600px; margin-left: auto; margin-right: auto;">
+                    The culinary delight you are looking for seems to have been removed from the menu. Please allow us
+                    to escort you back to our main dining area.
+                </p>
+                <a href="index.html" class="btn btn-primary hover-glow">Return Home</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SOFRA</h4>
+                    <p>Where culinary art meets elegance. Experience fine dining at its finest.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">f</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html#about">About Us</a>
+                        <a href="index.html#menu">Menu</a>
+                        <a href="index.html#reservation">Reservations</a>
+                        <a href="#">Private Events</a>
+                        <a href="#">Careers</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>123 Gourmet Avenue<br>New York, NY 10001</p>
+                    <p>Phone: (555) 123-4567<br>Email: info@sofra.com</p>
+                    <p><strong>Hours:</strong><br>Tue-Sun: 5:00 PM - 11:00 PM<br>Monday: Closed</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sofra Fine Dining. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/ui-interactions.js"></script>
+</body>
+
+</html>

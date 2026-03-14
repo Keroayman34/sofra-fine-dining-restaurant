@@ -1,0 +1,18 @@
+<svg width="600" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="grad3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#F5F1E8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E8E4DC;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#grad3)"/>
+  <ellipse cx="300" cy="260" rx="120" ry="60" fill="#FA8072" opacity="0.7"/>
+  <rect x="240" y="300" width="15" height="80" fill="#228B22" opacity="0.6"/>
+  <rect x="270" y="300" width="15" height="80" fill="#228B22" opacity="0.6"/>
+  <rect x="315" y="300" width="15" height="80" fill="#228B22" opacity="0.6"/>
+  <rect x="345" y="300" width="15" height="80" fill="#228B22" opacity="0.6"/>
+  <text x="300" y="420" font-family="serif" font-size="32" fill="#2C2C2C" text-anchor="middle" font-weight="bold">Grilled Salmon</text>
+  <text x="300" y="460" font-family="sans-serif" font-size="16" fill="#5A5A5A" text-anchor="middle">Gourmet Seafood</text>
+  <text x="300" y="520" font-family="serif" font-size="28" fill="#C9A961" text-anchor="middle" font-weight="bold">$46</text>
+  <text x="300" y="560" font-family="sans-serif" font-size="12" fill="#8B8B8B" text-anchor="middle">Replace with actual food photo</text>
+</svg>

@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sofra - Premium fine-dining restaurant offering exquisite culinary experiences with elegant ambiance and exceptional service."
+    />
+    <meta
+      name="keywords"
+      content="fine dining, restaurant, gourmet food, luxury dining, Sofra"
+    />
+    <title>Sofra - Fine Dining Experience</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS (Grid & Utilities Only) -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/utilities.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" aria-label="Primary navigation">
+      <div class="container">
+        <div class="navbar-container">
+          <a href="#home" class="navbar-brand">SOFRA</a>
+
+          <div class="navbar-menu" id="navbarMenu">
+            <ul class="navbar-nav" id="primaryNavigation">
+              <li><a href="#home" class="nav-link">Home</a></li>
+              <li><a href="#about" class="nav-link">About</a></li>
+              <li><a href="#menu" class="nav-link">Menu</a></li>
+              <li><a href="#experience" class="nav-link">Experience</a></li>
+              <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+            </ul>
+
+            <a href="#reservation" class="btn btn-primary nav-cta hover-glow">
+              Reserve Table
+            </a>
+          </div>
+
+          <button
+            class="navbar-toggle"
+            id="navbarToggle"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-controls="navbarMenu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <div class="navbar-backdrop" id="navbarBackdrop" aria-hidden="true"></div>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+
+        <div class="container">
+          <div class="hero-content parallax">
+            <span class="section-subtitle hero-subtitle">WELCOME TO SOFRA</span>
+
+            <h1 class="hero-title">Where Culinary Art Meets Elegance</h1>
+
+            <p class="hero-description">
+              Experience the finest flavors crafted with passion, served with
+              sophistication in an atmosphere of timeless luxury.
+            </p>
+
+            <div class="hero-cta">
+              <a href="#menu" class="btn btn-primary hover-glow"
+                >Explore Menu</a
+              >
+              <a href="#reservation" class="btn btn-light hover-glow"
+                >Book a Table</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Preview Section -->
+      <section id="about" class="about-section">
+        <div class="container">
+          <div class="grid-2-col about-grid">
+            <div class="about-image animate-on-scroll">
+              <div class="image-wrapper aspect-portrait">
+                <img
+                  src="assets/image/about-chef.png"
+                  alt="Culinary Excellence"
+                  class="img-fluid"
+                />
+              </div>
+            </div>
+            <div class="about-content animate-on-scroll stagger-2">
+              <span class="section-subtitle">OUR STORY</span>
+              <h2 class="section-title">A Legacy of Culinary Excellence</h2>
+              <p>
+                At Sofra, we believe dining is an art form. Every dish tells a
+                story, every ingredient is carefully selected, and every moment
+                is crafted to create an unforgettable experience.
+              </p>
+              <p>
+                Our passionate team of culinary artisans combines traditional
+                techniques with modern innovation, bringing you flavors that
+                transcend the ordinary and elevate the extraordinary.
+              </p>
+              <a href="#" class="btn btn-outline mt-xl">Discover Our Journey</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Signature Dishes Section -->
+      <section id="dishes" class="dishes-section bg-secondary">
+        <div class="container">
+          <div class="section-header animate-on-scroll">
+            <span class="section-subtitle">CULINARY MASTERPIECES</span>
+            <h2 class="section-title">Signature Dishes</h2>
+            <p class="section-description">
+              Explore our most celebrated creations, each a testament to our
+              commitment to excellence and innovation.
+            </p>
+          </div>
+
+          <div class="grid-4-col">
+            <div class="card animate-on-scroll stagger-1">
+              <div class="card-image">
+                <img src="assets/image/dish-1.1.png" alt="Seared Scallops" />
+              </div>
+              <div class="card-content">
+                <h3 class="card-title">Seared Scallops</h3>
+                <p class="card-description">
+                  Pan-seared scallops with cauliflower purée, microgreens, and
+                  truffle oil.
+                </p>
+                <span class="card-price">$42</span>
+              </div>
+            </div>
+
+            <div class="card animate-on-scroll stagger-2">
+              <div class="card-image">
+                <img src="assets/image/dish-2.2.png" alt="Beef Tenderloin" />
+              </div>
+              <div class="card-content">
+                <h3 class="card-title">Beef Tenderloin</h3>
+                <p class="card-description">
+                  Prime beef tenderloin with roasted vegetables and red wine
+                  reduction.
+                </p>
+                <span class="card-price">$58</span>
+              </div>
+            </div>
+
+            <div class="card animate-on-scroll stagger-3">
+              <div class="card-image">
+                <img src="assets/image/dish-3.3.png" alt="Grilled Salmon" />
+              </div>
+              <div class="card-content">
+                <h3 class="card-title">Grilled Salmon</h3>
+                <p class="card-description">
+                  Atlantic salmon with asparagus, lemon butter sauce, and herbs.
+                </p>
+                <span class="card-price">$46</span>
+              </div>
+            </div>
+
+            <div class="card animate-on-scroll stagger-4">
+              <div class="card-image">
+                <img src="assets/image/dish-4.4.png" alt="Chocolate Fondant" />
+              </div>
+              <div class="card-content">
+                <h3 class="card-title">Chocolate Fondant</h3>
+                <p class="card-description">
+                  Warm chocolate fondant with vanilla ice cream and berry
+                  coulis.
+                </p>
+                <span class="card-price">$18</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Preview Section -->
+      <section id="menu" class="menu-section">
+        <div class="container">
+          <div class="section-header animate-on-scroll">
+            <span class="section-subtitle">DISCOVER</span>
+            <h2 class="section-title">Our Menu</h2>
+            <p class="section-description">
+              A curated selection of our finest offerings, crafted daily with
+              the freshest ingredients.
+            </p>
+          </div>
+
+          <div class="row">
+            <div class="col-lg-6 animate-on-scroll stagger-1">
+              <h3 class="menu-group-title">Appetizers</h3>
+
+              <div class="menu-item">
+                <div class="menu-item-content">
+                  <h4 class="menu-item-name">Burrata & Heirloom Tomatoes</h4>
+                  <p class="menu-item-description">
+                    Fresh burrata with heirloom tomatoes, basil, and aged
+                    balsamic.
+                  </p>
+                </div>
+                <span class="menu-item-price">$24</span>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-content">
+                  <h4 class="menu-item-name">Tuna Tartare</h4>
+                  <p class="menu-item-description">
+                    Yellowfin tuna with avocado, sesame, and citrus ponzu.
+                  </p>
+                </div>
+                <span class="menu-item-price">$28</span>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-content">
+                  <h4 class="menu-item-name">Foie Gras Terrine</h4>
+                  <p class="menu-item-description">
+                    House-made foie gras with fig compote and brioche.
+                  </p>
+                </div>
+                <span class="menu-item-price">$32</span>
+              </div>
+            </div>
+
+            <div class="col-lg-6 animate-on-scroll stagger-2">
+              <h3 class="menu-group-title">Main Courses</h3>
+
+              <div class="menu-item">
+                <div class="menu-item-content">
+                  <h4 class="menu-item-name">Wagyu Ribeye</h4>
+                  <p class="menu-item-description">
+                    Premium wagyu ribeye with truffle mashed potatoes and
+                    seasonal vegetables.
+                  </p>
+                </div>
+                <span class="menu-item-price">$85</span>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-content">
+                  <h4 class="menu-item-name">Lobster Risotto</h4>
+                  <p class="menu-item-description">
+                    Creamy saffron risotto with fresh lobster and parmesan.
+                  </p>
+                </div>
+                <span class="menu-item-price">$68</span>
+              </div>
+
+              <div class="menu-item">
+                <div class="menu-item-content">
+                  <h4 class="menu-item-name">Duck Confit</h4>
+                  <p class="menu-item-description">
+                    Slow-cooked duck leg with orange glaze and roasted root
+                    vegetables.
+                  </p>
+                </div>
+                <span class="menu-item-price">$52</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mt-2xl animate-on-scroll">
+            <a href="#" class="btn btn-primary hover-glow">View Full Menu</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience / Values Section -->
+      <section id="experience" class="experience-section bg-dark">
+        <div class="container">
+          <div class="section-header animate-on-scroll">
+            <span class="section-subtitle subtitle-light"
+              >THE SOFRA EXPERIENCE</span
+            >
+            <h2 class="section-title">More Than Just a Meal</h2>
+            <p class="section-description">
+              We create moments that linger long after the last bite.
+            </p>
+          </div>
+
+          <div class="grid-3-col">
+            <div class="text-center animate-on-scroll stagger-1">
+              <div class="experience-icon" aria-hidden="true">🍷</div>
+              <h3 class="experience-title">Curated Wine Selection</h3>
+              <p class="experience-text">
+                An extensive collection of premium wines from around the world,
+                expertly paired with your meal.
+              </p>
+            </div>
+
+            <div class="text-center animate-on-scroll stagger-2">
+              <div class="experience-icon" aria-hidden="true">👨‍🍳</div>
+              <h3 class="experience-title">Master Chefs</h3>
+              <p class="experience-text">
+                Our award-winning culinary team brings decades of experience and
+                passion to every dish.
+              </p>
+            </div>
+
+            <div class="text-center animate-on-scroll stagger-3">
+              <div class="experience-icon" aria-hidden="true">✨</div>
+              <h3 class="experience-title">Elegant Ambiance</h3>
+              <p class="experience-text">
+                Sophisticated interiors designed to provide the perfect backdrop
+                for your dining experience.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <section id="testimonials" class="testimonials-section">
+        <div class="container">
+          <div class="section-header animate-on-scroll">
+            <span class="section-subtitle">TESTIMONIALS</span>
+            <h2 class="section-title">What Our Guests Say</h2>
+          </div>
+
+          <div class="testimonial-slider">
+            <div class="testimonial-track" id="testimonialTrack">
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="testimonial-stars">★★★★★</div>
+                  <p class="testimonial-quote">
+                    "An absolutely extraordinary dining experience. Every dish
+                    was a masterpiece, and the service was impeccable. Sofra has
+                    become our go-to for special occasions."
+                  </p>
+                  <p class="testimonial-author">Sarah Mitchell</p>
+                  <p class="testimonial-role">Food Critic</p>
+                </div>
+              </div>
+
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="testimonial-stars">★★★★★</div>
+                  <p class="testimonial-quote">
+                    "The attention to detail is remarkable. From the ambiance to
+                    the presentation of each course, Sofra delivers a truly
+                    luxurious experience that exceeds all expectations."
+                  </p>
+                  <p class="testimonial-author">James Anderson</p>
+                  <p class="testimonial-role">Business Executive</p>
+                </div>
+              </div>
+
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="testimonial-stars">★★★★★</div>
+                  <p class="testimonial-quote">
+                    "We celebrated our anniversary at Sofra and it was magical.
+                    The food was exquisite, the wine pairing was perfect, and
+                    the staff made us feel incredibly special."
+                  </p>
+                  <p class="testimonial-author">Emily & David Chen</p>
+                  <p class="testimonial-role">Anniversary Celebration</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="slider-controls">
+              <button
+                class="slider-btn"
+                id="prevBtn"
+                aria-label="Previous testimonial"
+              >
+                ‹
+              </button>
+              <button
+                class="slider-btn"
+                id="nextBtn"
+                aria-label="Next testimonial"
+              >
+                ›
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section id="faq" class="faq-section bg-secondary">
+        <div class="container faq-container">
+          <div class="section-header animate-on-scroll">
+            <span class="section-subtitle">FREQUENTLY ASKED</span>
+            <h2 class="section-title">Questions</h2>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item animate-on-scroll stagger-1">
+              <button
+                class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq-answer-1"
+                id="faq-question-1"
+              >
+                <span>Do you accommodate dietary restrictions?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div
+                class="faq-answer"
+                id="faq-answer-1"
+                role="region"
+                aria-labelledby="faq-question-1"
+              >
+                <p>
+                  Absolutely. Our chefs are experienced in accommodating various
+                  dietary needs including vegetarian, vegan, gluten-free, and
+                  allergy-specific requirements. Please inform us when making
+                  your reservation.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll stagger-2">
+              <button
+                class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq-answer-2"
+                id="faq-question-2"
+              >
+                <span>What is the dress code?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div
+                class="faq-answer"
+                id="faq-answer-2"
+                role="region"
+                aria-labelledby="faq-question-2"
+              >
+                <p>
+                  We maintain a smart casual to business casual dress code. We
+                  kindly ask guests to avoid athletic wear, beachwear, and
+                  overly casual attire to preserve the elegant atmosphere.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll stagger-3">
+              <button
+                class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq-answer-3"
+                id="faq-question-3"
+              >
+                <span>How far in advance should I make a reservation?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div
+                class="faq-answer"
+                id="faq-answer-3"
+                role="region"
+                aria-labelledby="faq-question-3"
+              >
+                <p>
+                  We recommend booking at least 2-3 weeks in advance, especially
+                  for weekend evenings and special occasions. However, we always
+                  try to accommodate last-minute requests when possible.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll stagger-4">
+              <button
+                class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq-answer-4"
+                id="faq-question-4"
+              >
+                <span>Do you offer private dining or event spaces?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div
+                class="faq-answer"
+                id="faq-answer-4"
+                role="region"
+                aria-labelledby="faq-question-4"
+              >
+                <p>
+                  Yes, we have an exclusive private dining room that can
+                  accommodate up to 20 guests. It's perfect for business
+                  dinners, celebrations, and intimate gatherings. Please contact
+                  us for availability and custom menu options.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll stagger-5">
+              <button
+                class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq-answer-5"
+                id="faq-question-5"
+              >
+                <span>Is there parking available?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div
+                class="faq-answer"
+                id="faq-answer-5"
+                role="region"
+                aria-labelledby="faq-question-5"
+              >
+                <p>
+                  We offer complimentary valet parking for all our guests.
+                  Simply pull up to the entrance and our valet team will take
+                  care of your vehicle.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reservation CTA Section -->
+      <section id="reservation" class="reservation-section">
+        <div class="reservation-overlay" aria-hidden="true"></div>
+        <div class="container reservation-container">
+          <div class="text-center animate-on-scroll reservation-content">
+            <span class="section-subtitle subtitle-light"
+              >RESERVE YOUR TABLE</span
+            >
+            <h2 class="section-title reservation-title">
+              Begin Your Culinary Journey
+            </h2>
+            <p class="reservation-description">
+              Experience the art of fine dining. Book your table today and let
+              us create an unforgettable evening for you.
+            </p>
+            <div class="reservation-actions">
+              <a href="tel:+1234567890" class="btn btn-primary hover-glow"
+                >Call to Reserve</a
+              >
+              <a href="#" class="btn btn-light hover-glow">Book Online</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>SOFRA</h4>
+            <p>
+              Where culinary art meets elegance. Experience fine dining at its
+              finest.
+            </p>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="Facebook">f</a>
+              <a href="#" class="social-link" aria-label="Instagram">📷</a>
+              <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <div class="footer-links">
+              <a href="#about">About Us</a>
+              <a href="#menu">Menu</a>
+              <a href="#reservation">Reservations</a>
+              <a href="#">Private Events</a>
+              <a href="#">Careers</a>
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h4>Contact</h4>
+            <p>123 Gourmet Avenue<br />New York, NY 10001</p>
+            <p>Phone: (555) 123-4567<br />Email: info@sofra.com</p>
+            <p>
+              <strong>Hours:</strong><br />Tue-Sun: 5:00 PM - 11:00 PM<br />Monday:
+              Closed
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 Sofra Fine Dining. All rights reserved. | Privacy Policy
+            | Terms of Service
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/ui-interactions.js"></script>
+  </body>
+</html>
